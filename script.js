@@ -1,11 +1,11 @@
 const photos = [
-    "photo1.jpg",
-    "photo2.jpg",
-    "photo3.jpg",
-    "photo4.jpg",
-    "photo5.jpg",
-    "photo6.jpg",
-    "photo7.jpg"
+    "photo1.jpeg",
+    "photo2.jpeg",
+    "photo3.jpeg",
+    "photo4.jpeg",
+    "photo5.jpeg",
+    "photo6.jpeg",
+    "photo7.jpeg"
 ];
 
 const startBtn = document.getElementById("startBtn");
@@ -23,13 +23,13 @@ startBtn.addEventListener("click", () => {
 
     photo.src = photos[current];
 
-    const slideShow = setInterval(() => {
+    const timer = setInterval(() => {
 
         current++;
 
         if (current >= photos.length) {
 
-            clearInterval(slideShow);
+            clearInterval(timer);
 
             slideshow.style.display = "none";
             ending.style.display = "flex";
