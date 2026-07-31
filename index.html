@@ -1,35 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Serthlum ❤️</title>
-
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Birthday Surprise — Photo Slideshow</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <main>
+    <h1 class="sr-only">Birthday Surprise Photo Slideshow</h1>
 
-<div id="intro">
-    <h1>🎉 Happy Birthday 🎉</h1>
-    <h2>Serthlum ❤️</h2>
+    <section class="slideshow" aria-label="Birthday photos" data-start="0">
+      <div class="slideshow-viewport">
+        <ul class="slides" role="list">
+          <li class="slide" data-index="0">
+            <img src="photo1.jpg" alt="Photo 1: Smiling group at the party" loading="lazy" />
+          </li>
+          <li class="slide" data-index="1">
+            <img src="photo2.jpg" alt="Photo 2: Birthday cake with candles" loading="lazy" />
+          </li>
+          <li class="slide" data-index="2">
+            <img src="photo3.jpg" alt="Photo 3: Candids of guests" loading="lazy" />
+          </li>
+          <li class="slide" data-index="3">
+            <img src="photo4.jpg" alt="Photo 4: Decorations and balloons" loading="lazy" />
+          </li>
+          <li class="slide" data-index="4">
+            <img src="photo5.jpg" alt="Photo 5: Close-up smiling face" loading="lazy" />
+          </li>
+          <li class="slide" data-index="5">
+            <img src="photo6.jpg" alt="Photo 6: Group hug" loading="lazy" />
+          </li>
+          <li class="slide" data-index="6">
+            <img src="photo7.jpg" alt="Photo 7: Guests clapping" loading="lazy" />
+          </li>
+        </ul>
+      </div>
 
-    <button id="startBtn">Open Surprise</button>
-</div>
+      <button class="control prev" aria-label="Previous slide" title="Previous slide">
+        ‹
+      </button>
+      <button class="control next" aria-label="Next slide" title="Next slide">
+        ›
+      </button>
 
-<div id="slideshow" class="hidden">
+      <div class="dots" role="tablist" aria-label="Slide navigation">
+        <!-- JS will populate dot buttons for accessibility -->
+      </div>
 
-    <img id="slide" src="photo1.jpg">
+      <div class="caption" aria-live="polite" aria-atomic="true"></div>
+    </section>
+  </main>
 
-</div>
-
-<div id="ending" class="hidden">
-
-<h1>🎂 Happy Birthday ❤️</h1>
-
-</div>
-
-<script src="script.js"></script>
-
+  <script src="script.js" defer></script>
 </body>
 </html>
